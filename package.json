@@ -8,7 +8,7 @@
     "provider",
     "avorion"
   ],
-  "repository": "https://github.com/dirtyredz/atom-autocomplete-avorion",
+  "repository": "https://github.com/dirtyredz/autocomplete-avorion",
   "author": "Dirtyredz|David McClain <7119499+dirtyredz@users.noreply.github.com> (http://dirtyredz.com)",
   "license": "MIT",
   "engines": {
