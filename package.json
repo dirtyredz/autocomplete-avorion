@@ -9,7 +9,7 @@
     "avorion"
   ],
   "repository": "https://github.com/dirtyredz/autocomplete-avorion",
-  "author": "Dirtyredz|David McClain <7119499+dirtyredz@users.noreply.github.com> (http://dirtyredz.com)",
+  "author": "Dirtyredz|David McClain (http://dirtyredz.com)",
   "license": "MIT",
   "engines": {
     "atom": ">=0.50.0 <2.0.0"
